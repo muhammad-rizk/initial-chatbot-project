@@ -1,89 +1,63 @@
+print("Initializing ...")
+
 import os
-import sys
-from google import genai
+from dotenv import load_dotenv
+from groq import Groq
 
-MODEL_NAME = "gemini-2.5-flash"  # Fast and ideal for interactive chat
-
-# 2. ANSI Escape Codes for text coloring in the CLI
-YOU_COLOR = "\033[34m"
-GEMINI_COLOR = "\033[32m"
-RESET = "\033[0m"
-BOLD = "\033[1m"
+load_dotenv()
 
 
-def start_chat():
-    system_prompt = "You are a helpful AI assistant."
+client = Groq(
+    api_key=os.getenv("GROQ_API_KEY"),
+)
 
-    # Ensure API key is set
-    if not os.environ.get("GEMINI_API_KEY"):
-        print(
-            "Error: GEMINI_API_KEY environment variable not found.",
-            file=sys.stderr,
-        )
-        print("Please set it before running the script.", file=sys.stderr)
-        return
+print("--- Chat Setup ---\n")
+# 1. Ask for the System Prompt
+sys_input = input("Set \033[32mSystem Prompt\033[0m [Press Enter for default 'helpful assistant']: ")
+system_prompt = sys_input.strip() if sys_input.strip() else "You are a helpful assistant."
 
-    # Initialize the client (automatically picks up GEMINI_API_KEY)
-    client = genai.Client()
+# 2. Ask for Temperature
+temp_input = input("Set \033[32mTemperature\033[0m (0.0 - 2.0) [Press Enter for default 1.0]: ")
+temperature = float(temp_input) if temp_input.strip() else 1.0
 
-    print("\033[H\033[J")  # Clear screen
-    print(f"{BOLD}=== Gemini CLI Chat Initialized ==={RESET}")
-    print(f"Default System Prompt: \"{system_prompt}\"")
-    print("Type 'exit' or 'quit' to end the conversation.\n\n")
+# 3. Ask for Top-P
+topp_input = input("Set \033[32mTop-P\033[0m (0.0 - 1.0) [Press Enter for default 1.0]: ")
+top_p = float(topp_input) if topp_input.strip() else 1.0
 
-    custom_prompt = input("Write your own system prompt or keep the default (press Enter): ")
+# Initialize conversation history with the system prompt
+conversation_history = [{"role": "system", "content": system_prompt}]
 
-    if custom_prompt:
-        system_prompt = custom_prompt
-        print(f"Using custom prompt: \"{system_prompt}\"\n")
-    else:
-        print(f"Using default prompt: \"{system_prompt}\"\n")
+print(f"\n--- Session configured with: Temp={temperature}, Top-P={top_p} ---")
+print("Chat started! Type 'exit' to quit.\n")
 
+while True:
     try:
-        # 3. Create the chat session with history and system instruction
-        chat = client.chats.create(
-            model=MODEL_NAME,
-            config=genai.types.GenerateContentConfig(
-                system_instruction=system_prompt
-            ),
-        )
 
-        # 4. Main conversation loop
-        while True:
-            try:
-                # Get user input
-                user_input = input(f"{YOU_COLOR}{BOLD}You:{RESET} ")
+        user_input = input("You: ")
+        if user_input.strip().lower() in ["exit", "quit"]:
+            print("Goodbye!")
+            break
+        
+        if not user_input.strip():
+            continue
 
-                # Check for exit commands
-                if user_input.strip().lower() in ["exit", "quit"]:
-                    print("\nGoodbye!")
-                    break
+    except KeyboardInterrupt:
+        print("\nKeyboard Interrupt detected. Goodbye!")
+        break
 
-                # Skip empty lines
-                if not user_input.strip():
-                    continue
-
-                # Visual indicator for thinking
-                print(f"{GEMINI_COLOR}{BOLD}Gemini:{RESET} Thinking...", end="\r")
-
-                # Send message to the ongoing session
-                response = chat.send_message(user_input)
-
-                # Clear the "Thinking..." line and print the response
-                print(" " * 30, end="\r")  # Overwrite line with spaces
-                print(f"{GEMINI_COLOR}{BOLD}Gemini:{RESET} {response.text}\n")
-
-            except KeyboardInterrupt:
-                # Handle Ctrl+C gracefully
-                print("\n\nGoodbye!")
-                break
-            except Exception as e:
-                print(f"\nAn error occurred during chat: {e}\n")
-
-    except Exception as e:
-        print(f"Failed to start chat session: {e}")
-
-
-if __name__ == "__main__":
-    print("Initializing ...")
-    start_chat()
+    # Add the user's new message straight into the ongoing history
+    conversation_history.append({"role": "user", "content": user_input})
+    
+    # Send the whole list using the permanent configuration variables
+    chat_completion = client.chat.completions.create(
+        messages=conversation_history,
+        model="llama-3.3-70b-versatile",
+        temperature=temperature,
+        top_p=top_p
+    )
+    
+    assistant_response = chat_completion.choices[0].message.content
+    print(f"\nAI: {assistant_response}\n")
+    
+    # Add the AI's response to keep the memory chain rolling
+    conversation_history.append({"role": "assistant", "content": assistant_response})
