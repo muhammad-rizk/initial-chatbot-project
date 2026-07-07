@@ -27,11 +27,11 @@
 3) Choose a model provider (Anthropic, OpenAI, google or an open source model) that you will work with.
 4) Make your first API call, to make sure your chosen model is ready and can be accessed successfully. 
 5) Commit your script to the repo. 
-6) Experiment with different prompts applying prompt the different prompt techniques you learn: take one task, write five prompt variations, run each, and record what changed and why.
+6) Experiment with different prompts applying the different prompt techniques you learn: take one task, write five prompt variations, run each, and record what changed and why.
 7) Create a CLI chatbot 
-A configurable system prompt
-Conversation history
-Handling of empty/odd input
+    - A configurable system prompt
+    - Conversation history
+    - Handling of empty/odd input
 8) Create a readme  file
 
 <br>
@@ -44,6 +44,7 @@ Handling of empty/odd input
 1) What is RAG
 2) When to use it
 3) Embeddings (in depth)
+    - Symmetric vs asymmetric embeddings
 4) Semantic Vs keyword search
 5) Similarity 
 6) Chunking
@@ -55,10 +56,12 @@ Handling of empty/odd input
 ### Hands on:
 
 1) Generate embeddings for short sentences, compute similarity between sentences and a query and confirm that similar sentences have higher similarity. (Push the ranking script to the repo)
-2) Start implementing the blocks of the RAG pipeline:
+2) (Optional) - use a symmetric embedding model to embed a certain chosen content then use an asymmetric one and compare how similarity to a query changes.
+3) Start implementing the blocks of the RAG pipeline:
     - Chunk provided documents in the appropriate way. 
-    Experiment with chunck sizes and techniques to find the best way for your data.
-    - Use a vector database to embed and store the chunks, implement a function that takes a query and returns the top-k most similar chunks.
+    (Experiment with chunck sizes and techniques to find the best way for your data.)
+    - Use a vector database to embed and store the chunks.
+    - Implement a function that takes a query and returns the top-k most similar chunks.
     - Build full pipeline by combining chunking, storing, retrieval and prompting.
     - Add citation/source attribution (grounding answers with the chunk it was generated from).
 
@@ -72,7 +75,9 @@ Handling of empty/odd input
 1) Gaurdrails
 2) RAG evaluation
 3) Retrieval tuning 
-4) Reranking
+4) Reranking 
+    - Why do we use it ?
+    - bi-encoder vs cross-encoder
 
 ### Hands on:
 

@@ -1,0 +1,4 @@
+ollama #for open source LLMs
+chromadb
+pypdf
+numpy
