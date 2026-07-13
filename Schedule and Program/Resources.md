@@ -9,4 +9,4 @@
 - [Build a RAG system from scratch]( https://www.dataquest.io/blog/build-a-rag-system-from-scratch/)
 - [Streamlit](https://docs.streamlit.io/)
 - [RAGAS (evaluation)](https://docs.ragas.io/)
-- [Hands on RAG for production](https://learning.oreilly.com/library/view/hands-on-rag-for/9798341621701/)
+- [Hands on RAG for production](https://learning.oreilly.com/library/view/hands-on-rag-for/9798341621701/) Book by Ofer Mendelevitch, Forrest Sheng Bao
