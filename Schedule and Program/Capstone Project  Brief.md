@@ -78,7 +78,7 @@ By the end, the intern should be able to:
 ## 6. Tech stack
 
 - **Language:** Python 3.11+
-- **LLM + embeddings:** whichever provider the inter prefers (Anthropic or OpenAI) — keep it consistent
+- **LLM + embeddings:** whichever provider or open source model the intern prefers - keep it consistent
 - **Vector DB:** Chroma (FAISS is an acceptable alternative)
 - **PDF extraction:** `pypdf` or `pdfplumber`
 - **UI:** Streamlit
