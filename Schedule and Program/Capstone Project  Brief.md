@@ -95,7 +95,7 @@ By the end, the intern should be able to:
 
 ## 8. Suggested dataset
 
-Use **20–50 PDFs on a single coherent topic** so retrieval has something meaningful to find. Good options: public policy documents, product manuals, a set of regulatory or standards documents, or open research papers on one theme. To make it resemble real team work, sanitized policy/manual-style PDFs are ideal — but nothing sensitive or confidential.
+Use **5-10 documents on 2 or 3 different topics** so retrieval has something meaningful to find. Good options: public policy documents, product manuals, a set of regulatory or standards documents, or open research papers on one theme.
 
 ## 9. Acceptance criteria (how we know it's good)
 
