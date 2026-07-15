@@ -11,9 +11,9 @@ This repository contains all tasks, projects, and learning materials for the **A
 
 ## 🎯 Program Objectives
 
-- Build foundational knowledge in Artificial Intelligence and Machine Learning
+- Build foundational knowledge in Artificial Intelligence Engineering 
 - Develop practical coding and problem-solving skills
-- Work on real-world AI/ML projects and use cases
+- Work on real-world AI/ML projects, solutions and use cases
 - Collaborate with team members and mentors
 - Document learning progress and insights
 
@@ -23,9 +23,9 @@ This repository contains all tasks, projects, and learning materials for the **A
 
 ```
 ├── README.md                    # Project overview and guidelines
-├── docs/                        # Documentation and references
-├── tasks/                       # Internship tasks and assignments
-├── projects/                    # Hands-on projects
+├── docs/                        # Internship schedule and program
+├── capstone-project/            # Main hands-on project of the internship
+├── projects/                    # extra hands-on projects (optional)
 └── resources/                   # Learning materials and references
 ```
 
@@ -44,8 +44,8 @@ This repository contains all tasks, projects, and learning materials for the **A
    - Configure your Python/ML environment
    - Review the documentation in `/docs`
 
-3. **Start with the first task**
-   - Navigate to the `/tasks` directory
+3. **Start with the first week's tasks**
+   - Navigate to the `/schedule` directory
    - Read the task descriptions and requirements
    - Follow the submission guidelines
 
@@ -53,10 +53,10 @@ This repository contains all tasks, projects, and learning materials for the **A
 
 ## 📝 Task Submission Guidelines
 
-- Each task should be completed in its designated folder
+- Each task should be completed in time frame
 - Include clear documentation and comments in your code
-- Follow the specified naming conventions
-- Create a pull request with your completed work
+- Follow the specified naming conventions if any
+- Push your work on a branch with your name
 - Include a summary of your approach and key learnings
 
 ---
@@ -64,17 +64,16 @@ This repository contains all tasks, projects, and learning materials for the **A
 ## 🔧 Technology Stack
 
 - **Languages**: Python (primary)
-- **ML Libraries**: TensorFlow, PyTorch, scikit-learn, etc.
-- **Data Processing**: Pandas, NumPy
-- **Visualization**: Matplotlib, Seaborn
+- **ML Libraries**: 
+- **Data Processing**: 
+- **Visualization**: 
 - **Version Control**: Git & GitHub
 
 ---
 
 ## 📖 Learning Resources
 
-- Check the `/resources` folder for recommended papers, tutorials, and links
-- Review `/docs` for detailed guides and best practices
+- Check the `/resources` folder for recommended papers, tutorials, books and links
 - Connect with mentors and team members for support
 
 ---
