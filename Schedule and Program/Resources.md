@@ -1,6 +1,7 @@
 # AI and LLMs Foundations
 - [Intro to Large Language Models](https://www.youtube.com/watch?v=zjkBMFhNj_g) by Andrej Karpathy 
 - [Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI) by Andrej Karpathy
+- [Deep Learning.ai](https://www.deeplearning.ai/courses) - AI specialized platform
 - [Prompt Engineering Guide](https://www.promptingguide.ai/techniques) by promptingguide.ai
 - [Google Prompting Essentials](https://www.skills.google/paths/2337/course_templates/1229) by Google Skills
 - [AI Engineering Roadmap 2026](https://roadmap.sh/ai-engineer)
@@ -8,5 +9,6 @@
 - [Anthropic cookbook (RAG recipes)](https://github.com/anthropics/anthropic-cookbook)
 - [Build a RAG system from scratch]( https://www.dataquest.io/blog/build-a-rag-system-from-scratch/)
 - [Streamlit](https://docs.streamlit.io/)
+- [DeepEval documentation](https://deepeval.com/docs/introduction) for RAG Evaluation
 - [RAGAS (evaluation)](https://docs.ragas.io/)
-- [Hands on RAG for production](https://learning.oreilly.com/library/view/hands-on-rag-for/9798341621701/) Book by Ofer Mendelevitch, Forrest Sheng Bao
+- [Hands on RAG for production](https://learning.oreilly.com/library/view/hands-on-rag-for/9798341621701/) Book by Ofer Mendelevitch, Forrest Sheng Bao (needs Oreilly access).
