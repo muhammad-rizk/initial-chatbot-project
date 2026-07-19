@@ -23,10 +23,10 @@ This repository contains all tasks, projects, and learning materials for the **A
 
 ```
 ├── README.md                    # Project overview and guidelines
-├── docs/                        # Internship schedule and program
-├── capstone-project/            # Main hands-on project of the internship
-├── projects/                    # extra hands-on projects (optional)
-└── resources/                   # Learning materials and references
+├── Internship Program/                        # Internship schedule and program
+├── Capstone Project Brief/      # Main hands-on project of the internship
+├── Projects/                    # extra hands-on projects (optional)
+└── Resources/                   # Learning materials and references
 ```
 
 ---
@@ -42,10 +42,10 @@ This repository contains all tasks, projects, and learning materials for the **A
 2. **Set up your environment**
    - Install required dependencies
    - Configure your Python/ML environment
-   - Review the documentation in `/docs`
+   - Review the documentation in `/Internship Program`
 
 3. **Start with the first week's tasks**
-   - Navigate to the `/schedule` directory
+   - Navigate to the `/Schedule and Program/Internship program` directory
    - Read the task descriptions and requirements
    - Follow the submission guidelines
 
@@ -58,13 +58,14 @@ This repository contains all tasks, projects, and learning materials for the **A
 - Follow the specified naming conventions if any
 - Push your work on a branch with your name
 - Include a summary of your approach and key learnings
+- Don't include any secrets or API keys in your submission
 
 ---
 
 ## 🔧 Technology Stack
 
 - **Languages**: Python (primary)
-- **ML Libraries**: 
+- **Libraries**: 
 - **Data Processing**: 
 - **Visualization**: 
 - **Version Control**: Git & GitHub
@@ -90,26 +91,15 @@ This repository contains all tasks, projects, and learning materials for the **A
 ## 📅 Important Dates & Milestones
 
 - **Program Start**: 2026
-- **Level 1 Duration**: [Specify duration]
-- **Submission Deadlines**: [To be updated as tasks are released]
-
----
-
-## ✅ Checklist
-
-- [ ] Set up development environment
-- [ ] Read repository structure and guidelines
-- [ ] Review available resources and documentation
-- [ ] Start with the first assigned task
-- [ ] Familiarize yourself with the team and mentors
+- **Level 1 Duration**: 3-4 weeks
 
 ---
 
 ## 📞 Support & Communication
 
-- **Mentor**: [To be added]
-- **Team Lead**: [To be added]
-- **Communication Channel**: GitHub Issues / Discussions
+- **Mentor**: Salma Amr ELmasry
+- **Team Lead**: Omar Albarahamtoshy
+- **Communication Channel**: GitHub Issues / Discussions / Whatsapp group
 - **Questions**: Reach out via GitHub or designated communication platform
 
 ---
@@ -125,8 +115,8 @@ This repository is private and for internship use only.
 **Program**: AI-Engineering-Path-Level-1  
 **Organization**: EFG Internships  
 **Year**: 2026  
-**Participant**: SalmaAlmasry
+**Mentor**: SalmaAlmasry
 
 ---
 
-**Last Updated**: July 15, 2026
+**Last Updated**: July 19, 2026
