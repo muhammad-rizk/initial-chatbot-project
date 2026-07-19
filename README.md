@@ -23,10 +23,11 @@ This repository contains all tasks, projects, and learning materials for the **A
 
 ```
 ├── README.md                    # Project overview and guidelines
-├── Internship Program/                        # Internship schedule and program
-├── Capstone Project Brief/      # Main hands-on project of the internship
-├── Projects/                    # extra hands-on projects (optional)
-└── Resources/                   # Learning materials and references
+└── Schedule and Program
+   ├── Internship Program/          # Internship schedule and program
+   ├── Capstone Project Brief/      # Main hands-on project of the internship
+   ├── Projects/                    # extra hands-on projects (optional)
+   └── Resources/                   # Learning materials and references
 ```
 
 ---
