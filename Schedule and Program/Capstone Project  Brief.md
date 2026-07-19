@@ -6,7 +6,7 @@
 
 ## 1. Summary
 
-Build a **document assistant**: an application where a user uploads a set of documents (PDFs), asks questions in natural language, and gets answers that are grounded in — and cite — the source material. If the documents don't contain the answer, the assistant says so rather than guessing.
+Build a **document assistant**: an application where a user uploads a set of documents (PDFs), asks questions in natural language, and gets answers that are grounded and cited in the source material. If the documents don't contain the answer, the assistant says so rather than guessing.
 
 This single project deliberately touches the entire practical GenAI stack: LLM APIs, prompting, embeddings, vector search, retrieval, structured output, citations, and evaluation. It's achievable for a beginner in three or four weeks.
 
