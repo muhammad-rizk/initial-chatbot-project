@@ -1,10 +1,16 @@
 import chromadb
 import ollama
 from embeddings import embed_query
+import json
+import uuid
+from datetime import datetime, timezone
+from pathlib import Path
 
 DB_DIR, COLLECTION = "chroma_db", "documents"
 CHAT_MODEL = "llama3.2:3b"     
 TOP_K = 4
+LOG_PATH = Path("eval_logs/interactions.jsonl")
+LOG_PATH.parent.mkdir(exist_ok=True)
 
 SYSTEM_PROMPT = (
     "You are a document assistant. Answer the user's question using ONLY the "
@@ -46,6 +52,28 @@ def answer(question: str):
     )
     return resp["message"]["content"].strip(), hits
 
+def log_interaction(query, reply, hits, extra=None):
+    record = {
+        "id": str(uuid.uuid4()),
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "query": query,
+        "answer": reply,
+        "retrieved_context": [
+            {
+                "rank": i + 1,
+                "text": h.get("text"),          # the actual chunk content, not just metadata
+                "source": h["source"],
+                "page": h["page"],
+                "distance": h["distance"],
+            }
+            for i, h in enumerate(hits)
+        ],
+        "num_chunks_retrieved": len(hits),
+        "metadata": extra or {},   # e.g. {"collection": COLLECTION, "embedding_model": "...", "top_k": 5}
+    }
+    with LOG_PATH.open("a", encoding="utf-8") as f:
+        f.write(json.dumps(record, ensure_ascii=False) + "\n")
+
 def main():
     try:
         chromadb.PersistentClient(path=DB_DIR).get_collection(COLLECTION)
@@ -71,6 +99,8 @@ def main():
         for i, h in enumerate(hits, start=1):
             print(f"  [{i}] {h['source']} p.{h['page']}   cosine distance {h['distance']:.3f}")
         print()
+
+        log_interaction(q, reply, hits)
 
 if __name__ == "__main__":
     main()
