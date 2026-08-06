@@ -9,7 +9,7 @@
 2) Where does an LLM's "knowledge" physically live, and what does that imply about updating it with new information?
     - it lives in its weights which means that to change it we need to retrain the model not just chat with it.
 3) 
-    a) Why does a model produce confident, fluent answers that are completely wrong? (This is the diagnostic one — a good answer connects fluency to the training objective, not to a bug.) 
+    a) Why does a model produce confident, fluent answers that are completely wrong? (This is the diagnostic one — a good answer connects fluency to the training objective, not to a bug.) <br>
     b) Is the model "thinking" when it answers? Defend your answer either way.
     - The model doesn't think or reason it is just a pattern completer that generated statistically likely continuation to a sentence and truth is not a part of its objective.
 4) List the four core limitations of a base LLM and match each to a feature of the RAG assistant that addresses it.
@@ -113,7 +113,7 @@
     - It works because the role acts as a conditioning frame that biases the model toward the vocabulary, tone, depth, and assumptions statistically associated with that persona in its training data.
     - It does not add knowledge or reliability; it mostly shapes style and framing.
 2) 
-    a) Why might "you are an expert doctor" be risky rather than helpful in a system that must be trustworthy?
+    a) Why might "you are an expert doctor" be risky rather than helpful in a system that must be trustworthy? <br>
     b) Does a confident persona make a hallucinated answer better or worse? Why?
         - A persona can make a wrong answer sound more authoritative, which is actively dangerous in a grounded-QA project — a confident expert tone on a hallucinated answer is worse than a hesitant one.
 
