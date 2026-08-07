@@ -6,7 +6,7 @@
 
 ## 1. Summary
 
-Build a **document assistant**: an application where a user uploads a set of documents (PDFs), asks questions in natural language, and gets answers that are grounded in — and cite — the source material. If the documents don't contain the answer, the assistant says so rather than guessing.
+Build a **document assistant**: an application where a user uploads a set of documents (PDFs), asks questions in natural language, and gets answers that are grounded and cited in the source material. If the documents don't contain the answer, the assistant says so rather than guessing.
 
 This single project deliberately touches the entire practical GenAI stack: LLM APIs, prompting, embeddings, vector search, retrieval, structured output, citations, and evaluation. It's achievable for a beginner in three or four weeks.
 
@@ -78,7 +78,7 @@ By the end, the intern should be able to:
 ## 6. Tech stack
 
 - **Language:** Python 3.11+
-- **LLM + embeddings:** whichever provider the inter prefers (Anthropic or OpenAI) — keep it consistent
+- **LLM + embeddings:** whichever provider or open source model the intern prefers - keep it consistent
 - **Vector DB:** Chroma (FAISS is an acceptable alternative)
 - **PDF extraction:** `pypdf` or `pdfplumber`
 - **UI:** Streamlit
@@ -95,7 +95,7 @@ By the end, the intern should be able to:
 
 ## 8. Suggested dataset
 
-Use **20–50 PDFs on a single coherent topic** so retrieval has something meaningful to find. Good options: public policy documents, product manuals, a set of regulatory or standards documents, or open research papers on one theme. To make it resemble real team work, sanitized policy/manual-style PDFs are ideal — but nothing sensitive or confidential.
+Use **5-10 documents on 2 or 3 different topics** so retrieval has something meaningful to find. Good options: public policy documents, product manuals, a set of regulatory or standards documents, or open research papers on one theme.
 
 ## 9. Acceptance criteria (how we know it's good)
 
