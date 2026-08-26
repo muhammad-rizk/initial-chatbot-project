@@ -1,5 +1,0 @@
-ollama #for open source LLMs
-chromadb
-pypdf
-numpy
-rank-bm25
